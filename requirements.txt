@@ -58,7 +58,7 @@ idna==3.11
     #   httpx
 passlib==1.7.4
     # via llm-p (pyproject.toml)
-pyasn1==0.6.3
+pyasn1==0.6.4
     # via
     #   python-jose
     #   rsa
